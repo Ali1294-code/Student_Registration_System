@@ -28,6 +28,9 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
             this.edit_button = new System.Windows.Forms.Button();
             this.add_button = new System.Windows.Forms.Button();
             this.delete_button = new System.Windows.Forms.Button();
@@ -47,12 +50,14 @@
             this.email_textBox = new System.Windows.Forms.TextBox();
             this.phone_textBox = new System.Windows.Forms.TextBox();
             this.level_comboBox = new System.Windows.Forms.ComboBox();
+            this.dataGridView1 = new System.Windows.Forms.DataGridView();
+            ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
             this.SuspendLayout();
             // 
             // edit_button
             // 
             this.edit_button.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.edit_button.Location = new System.Drawing.Point(192, 343);
+            this.edit_button.Location = new System.Drawing.Point(453, 358);
             this.edit_button.Name = "edit_button";
             this.edit_button.Size = new System.Drawing.Size(134, 65);
             this.edit_button.TabIndex = 0;
@@ -62,7 +67,7 @@
             // add_button
             // 
             this.add_button.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.add_button.Location = new System.Drawing.Point(332, 343);
+            this.add_button.Location = new System.Drawing.Point(593, 358);
             this.add_button.Name = "add_button";
             this.add_button.Size = new System.Drawing.Size(134, 65);
             this.add_button.TabIndex = 1;
@@ -72,7 +77,7 @@
             // delete_button
             // 
             this.delete_button.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.delete_button.Location = new System.Drawing.Point(472, 343);
+            this.delete_button.Location = new System.Drawing.Point(733, 358);
             this.delete_button.Name = "delete_button";
             this.delete_button.Size = new System.Drawing.Size(134, 65);
             this.delete_button.TabIndex = 2;
@@ -82,7 +87,7 @@
             // clear_button
             // 
             this.clear_button.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.clear_button.Location = new System.Drawing.Point(612, 343);
+            this.clear_button.Location = new System.Drawing.Point(873, 358);
             this.clear_button.Name = "clear_button";
             this.clear_button.Size = new System.Drawing.Size(134, 65);
             this.clear_button.TabIndex = 3;
@@ -92,9 +97,9 @@
             // search_button
             // 
             this.search_button.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.search_button.Location = new System.Drawing.Point(52, 343);
+            this.search_button.Location = new System.Drawing.Point(179, 358);
             this.search_button.Name = "search_button";
-            this.search_button.Size = new System.Drawing.Size(134, 65);
+            this.search_button.Size = new System.Drawing.Size(268, 65);
             this.search_button.TabIndex = 4;
             this.search_button.Text = "Search";
             this.search_button.UseVisualStyleBackColor = true;
@@ -103,7 +108,7 @@
             // 
             this.student_id_label.AutoSize = true;
             this.student_id_label.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.student_id_label.Location = new System.Drawing.Point(49, 47);
+            this.student_id_label.Location = new System.Drawing.Point(36, 27);
             this.student_id_label.Name = "student_id_label";
             this.student_id_label.Size = new System.Drawing.Size(22, 16);
             this.student_id_label.TabIndex = 5;
@@ -113,7 +118,7 @@
             // 
             this.student_name_label.AutoSize = true;
             this.student_name_label.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.student_name_label.Location = new System.Drawing.Point(49, 102);
+            this.student_name_label.Location = new System.Drawing.Point(36, 83);
             this.student_name_label.Name = "student_name_label";
             this.student_name_label.Size = new System.Drawing.Size(77, 16);
             this.student_name_label.TabIndex = 6;
@@ -123,7 +128,7 @@
             // 
             this.cpr_label.AutoSize = true;
             this.cpr_label.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.cpr_label.Location = new System.Drawing.Point(49, 166);
+            this.cpr_label.Location = new System.Drawing.Point(36, 201);
             this.cpr_label.Name = "cpr_label";
             this.cpr_label.Size = new System.Drawing.Size(38, 16);
             this.cpr_label.TabIndex = 7;
@@ -133,7 +138,7 @@
             // 
             this.major_label.AutoSize = true;
             this.major_label.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.major_label.Location = new System.Drawing.Point(49, 235);
+            this.major_label.Location = new System.Drawing.Point(36, 142);
             this.major_label.Name = "major_label";
             this.major_label.Size = new System.Drawing.Size(46, 16);
             this.major_label.TabIndex = 8;
@@ -143,7 +148,7 @@
             // 
             this.gpa_label.AutoSize = true;
             this.gpa_label.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.gpa_label.Location = new System.Drawing.Point(189, 47);
+            this.gpa_label.Location = new System.Drawing.Point(36, 380);
             this.gpa_label.Name = "gpa_label";
             this.gpa_label.Size = new System.Drawing.Size(45, 16);
             this.gpa_label.TabIndex = 9;
@@ -153,7 +158,7 @@
             // 
             this.email_label.AutoSize = true;
             this.email_label.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.email_label.Location = new System.Drawing.Point(189, 102);
+            this.email_label.Location = new System.Drawing.Point(36, 259);
             this.email_label.Name = "email_label";
             this.email_label.Size = new System.Drawing.Size(46, 16);
             this.email_label.TabIndex = 10;
@@ -163,7 +168,7 @@
             // 
             this.phone_label.AutoSize = true;
             this.phone_label.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.phone_label.Location = new System.Drawing.Point(189, 166);
+            this.phone_label.Location = new System.Drawing.Point(36, 319);
             this.phone_label.Name = "phone_label";
             this.phone_label.Size = new System.Drawing.Size(51, 16);
             this.phone_label.TabIndex = 11;
@@ -171,7 +176,7 @@
             // 
             // ID_textBox
             // 
-            this.ID_textBox.Location = new System.Drawing.Point(52, 65);
+            this.ID_textBox.Location = new System.Drawing.Point(39, 45);
             this.ID_textBox.Name = "ID_textBox";
             this.ID_textBox.Size = new System.Drawing.Size(119, 22);
             this.ID_textBox.TabIndex = 12;
@@ -179,35 +184,35 @@
             // 
             // full_name_textBox
             // 
-            this.full_name_textBox.Location = new System.Drawing.Point(52, 121);
+            this.full_name_textBox.Location = new System.Drawing.Point(39, 102);
             this.full_name_textBox.Name = "full_name_textBox";
             this.full_name_textBox.Size = new System.Drawing.Size(119, 22);
             this.full_name_textBox.TabIndex = 13;
             // 
             // cpr_textBox
             // 
-            this.cpr_textBox.Location = new System.Drawing.Point(52, 185);
+            this.cpr_textBox.Location = new System.Drawing.Point(39, 220);
             this.cpr_textBox.Name = "cpr_textBox";
             this.cpr_textBox.Size = new System.Drawing.Size(119, 22);
             this.cpr_textBox.TabIndex = 14;
             // 
             // major_textBox
             // 
-            this.major_textBox.Location = new System.Drawing.Point(52, 254);
+            this.major_textBox.Location = new System.Drawing.Point(39, 161);
             this.major_textBox.Name = "major_textBox";
             this.major_textBox.Size = new System.Drawing.Size(119, 22);
             this.major_textBox.TabIndex = 15;
             // 
             // email_textBox
             // 
-            this.email_textBox.Location = new System.Drawing.Point(192, 121);
+            this.email_textBox.Location = new System.Drawing.Point(39, 278);
             this.email_textBox.Name = "email_textBox";
             this.email_textBox.Size = new System.Drawing.Size(119, 22);
             this.email_textBox.TabIndex = 17;
             // 
             // phone_textBox
             // 
-            this.phone_textBox.Location = new System.Drawing.Point(192, 185);
+            this.phone_textBox.Location = new System.Drawing.Point(39, 338);
             this.phone_textBox.Name = "phone_textBox";
             this.phone_textBox.Size = new System.Drawing.Size(119, 22);
             this.phone_textBox.TabIndex = 18;
@@ -220,16 +225,51 @@
             "Sophomore",
             "Junior",
             "Senior"});
-            this.level_comboBox.Location = new System.Drawing.Point(192, 66);
+            this.level_comboBox.Location = new System.Drawing.Point(39, 399);
             this.level_comboBox.Name = "level_comboBox";
             this.level_comboBox.Size = new System.Drawing.Size(119, 24);
             this.level_comboBox.TabIndex = 19;
+            // 
+            // dataGridView1
+            // 
+            dataGridViewCellStyle1.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle1.BackColor = System.Drawing.SystemColors.Control;
+            dataGridViewCellStyle1.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle1.ForeColor = System.Drawing.SystemColors.WindowText;
+            dataGridViewCellStyle1.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle1.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle1.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dataGridView1.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle1;
+            this.dataGridView1.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dataGridViewCellStyle2.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle2.BackColor = System.Drawing.SystemColors.Window;
+            dataGridViewCellStyle2.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle2.ForeColor = System.Drawing.SystemColors.ControlText;
+            dataGridViewCellStyle2.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle2.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle2.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
+            this.dataGridView1.DefaultCellStyle = dataGridViewCellStyle2;
+            this.dataGridView1.Location = new System.Drawing.Point(179, 45);
+            this.dataGridView1.Name = "dataGridView1";
+            dataGridViewCellStyle3.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle3.BackColor = System.Drawing.SystemColors.Control;
+            dataGridViewCellStyle3.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle3.ForeColor = System.Drawing.SystemColors.WindowText;
+            dataGridViewCellStyle3.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle3.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle3.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dataGridView1.RowHeadersDefaultCellStyle = dataGridViewCellStyle3;
+            this.dataGridView1.RowHeadersWidth = 51;
+            this.dataGridView1.RowTemplate.Height = 24;
+            this.dataGridView1.Size = new System.Drawing.Size(828, 290);
+            this.dataGridView1.TabIndex = 20;
             // 
             // Student
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(800, 450);
+            this.ClientSize = new System.Drawing.Size(1047, 456);
+            this.Controls.Add(this.dataGridView1);
             this.Controls.Add(this.level_comboBox);
             this.Controls.Add(this.phone_textBox);
             this.Controls.Add(this.email_textBox);
@@ -252,6 +292,7 @@
             this.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.Name = "Student";
             this.Text = "Student";
+            ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -278,5 +319,6 @@
         private System.Windows.Forms.TextBox email_textBox;
         private System.Windows.Forms.TextBox phone_textBox;
         private System.Windows.Forms.ComboBox level_comboBox;
+        private System.Windows.Forms.DataGridView dataGridView1;
     }
 }
