@@ -28,7 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.groupBox1 = new System.Windows.Forms.GroupBox();
+            this.Pages_groupBox = new System.Windows.Forms.GroupBox();
             this.Reports_button = new System.Windows.Forms.Button();
             this.Registration_button = new System.Windows.Forms.Button();
             this.Students_button = new System.Windows.Forms.Button();
@@ -38,27 +38,27 @@
             this.menuStrip1 = new System.Windows.Forms.MenuStrip();
             this.sdasToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.exitToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.groupBox1.SuspendLayout();
+            this.Pages_groupBox.SuspendLayout();
             this.menuStrip1.SuspendLayout();
             this.SuspendLayout();
             // 
-            // groupBox1
+            // Pages_groupBox
             // 
-            this.groupBox1.BackColor = System.Drawing.SystemColors.AppWorkspace;
-            this.groupBox1.Controls.Add(this.Reports_button);
-            this.groupBox1.Controls.Add(this.Registration_button);
-            this.groupBox1.Controls.Add(this.Students_button);
-            this.groupBox1.Controls.Add(this.Instructors_button);
-            this.groupBox1.Controls.Add(this.Courses_button);
-            this.groupBox1.Font = new System.Drawing.Font("Microsoft YaHei", 12F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.groupBox1.Location = new System.Drawing.Point(11, 100);
-            this.groupBox1.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
-            this.groupBox1.Name = "groupBox1";
-            this.groupBox1.Padding = new System.Windows.Forms.Padding(3, 2, 3, 2);
-            this.groupBox1.Size = new System.Drawing.Size(198, 338);
-            this.groupBox1.TabIndex = 9;
-            this.groupBox1.TabStop = false;
-            this.groupBox1.Text = "Home";
+            this.Pages_groupBox.BackColor = System.Drawing.SystemColors.AppWorkspace;
+            this.Pages_groupBox.Controls.Add(this.Reports_button);
+            this.Pages_groupBox.Controls.Add(this.Registration_button);
+            this.Pages_groupBox.Controls.Add(this.Students_button);
+            this.Pages_groupBox.Controls.Add(this.Instructors_button);
+            this.Pages_groupBox.Controls.Add(this.Courses_button);
+            this.Pages_groupBox.Font = new System.Drawing.Font("Microsoft YaHei", 12F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.Pages_groupBox.Location = new System.Drawing.Point(11, 100);
+            this.Pages_groupBox.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.Pages_groupBox.Name = "Pages_groupBox";
+            this.Pages_groupBox.Padding = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.Pages_groupBox.Size = new System.Drawing.Size(198, 338);
+            this.Pages_groupBox.TabIndex = 9;
+            this.Pages_groupBox.TabStop = false;
+            this.Pages_groupBox.Text = "Pages";
             // 
             // Reports_button
             // 
@@ -150,12 +150,12 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(800, 450);
-            this.Controls.Add(this.groupBox1);
+            this.Controls.Add(this.Pages_groupBox);
             this.Controls.Add(this.label1);
             this.Controls.Add(this.menuStrip1);
             this.Name = "Form1";
             this.Text = "Home Page";
-            this.groupBox1.ResumeLayout(false);
+            this.Pages_groupBox.ResumeLayout(false);
             this.menuStrip1.ResumeLayout(false);
             this.menuStrip1.PerformLayout();
             this.ResumeLayout(false);
@@ -165,7 +165,7 @@
 
         #endregion
 
-        private System.Windows.Forms.GroupBox groupBox1;
+        private System.Windows.Forms.GroupBox Pages_groupBox;
         private System.Windows.Forms.Button Reports_button;
         private System.Windows.Forms.Button Registration_button;
         private System.Windows.Forms.Button Students_button;

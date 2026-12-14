@@ -6,12 +6,12 @@ using System.Runtime.InteropServices;
 // set of attributes. Change these attribute values to modify the information
 // associated with an assembly.
 [assembly: AssemblyTitle("Student Registration System")]
-[assembly: AssemblyDescription("")]
+[assembly: AssemblyDescription("Ali Abdulmajeed 202402475 \t Abdulla A.khaleq202407115 \t Hassan Ali202404778 \t Hussain Ali.A202407628")]
 [assembly: AssemblyConfiguration("")]
-[assembly: AssemblyCompany("")]
+[assembly: AssemblyCompany("University of Bahrain")]
 [assembly: AssemblyProduct("Student Registration System")]
 [assembly: AssemblyCopyright("Copyright ©  2026")]
-[assembly: AssemblyTrademark("")]
+[assembly: AssemblyTrademark("UOB")]
 [assembly: AssemblyCulture("")]
 
 // Setting ComVisible to false makes the types in this assembly not visible
